@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#7c3aed" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Avinash Pandey</title>
+    <meta name="title" content="Avinash Pandey" />
+    <meta name="description"
+        content="Avinash Pandey- Professional Software Engineer specializing in Python development, AI integration, and open-source contributions. Building innovative solutions that empower businesses globally." />
+    <meta name="keywords"
+        content="Avinash Pandey, Python Developer, Mobile App Development, Cross-Platform Apps, Full-Stack Developer, Open Source, India Developer, Software Engineer, Personal Brand" />
+    <meta name="author" content="Avinash Pandey" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://github.com/avinash9354" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://github.com/avinash9354" />
+    <meta property="og:title" content="Avinash Pandey - Python App Developer" />
+    <meta property="og:description"
+        content="Professional Software Engineer specializing in Python development, AI integration, and open-source contributions." />
+    <meta property="og:image" content="https://i.postimg.cc/VNG8ZQ6N/blue-suit-same-size.png" />
+    <meta property="og:site_name" content="Avinash Pandey Portfolio" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://github.com/avinash9354" />
+    <meta property="twitter:title" content="Avinash Pandey - Full-Stack Python App Developer" />
+    <meta property="twitter:description"
+        content="Professional Software Engineer specializing in Python development, AI integration, and open-source contributions." />
+    <meta property="twitter:image" content="https://i.postimg.cc/VNG8ZQ6N/blue-suit-same-size.png" />
+    <meta property="twitter:creator" content="@AvinashPandey" />
+
+    <!-- Theme and App Meta - Browser-specific color customization -->
+    <!-- Chrome/Edge theme color -->
+    
+    <!-- Safari status bar style -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- Windows tile color -->
+    <meta name="msapplication-TileColor" content="#7c3aed" />
+    <!-- General color fallback -->
+    <meta name="color" content="#7c3aed" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <style>
+        /* Custom CSS */
+        :root {
+            --primary-color: #7c3aed;
+            --bg-color: #111827;
+            --text-color: #f9fafb;
+            --card-bg: #1f2937;
+        }
+
+        /* Light theme variables */
+        [data-theme="light"] {
+            --bg-color: #f9fafb;
+            --text-color: #111827;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            transition: all 0.3s ease;
+        }
+        
+        .animation-delay-1 {
+            animation-delay: 0.5s;
+        }
+        
+        .animation-delay-2 {
+            animation-delay: 1s;
+        }
+        
+        .scroll-indicator {
+            animation: bounce 2s infinite;
+        }
+        
+        .hamburger-line {
+            transition: all 0.3s ease-in-out;
+        }
+        
+        .hamburger.active .hamburger-line:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+        
+        .hamburger.active .hamburger-line:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active .hamburger-line:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+        
+        .nav-link.active {
+            color: white;
+            background-color: rgba(124, 58, 237, 0.1);
+        }
+        
+        .mobile-nav-link.active {
+            color: white;
+            background-color: rgba(124, 58, 237, 0.2);
+        }
+        
+        .portfolio-filter.active {
+            background-color: rgb(124, 58, 237);
+            color: white;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+        }
+        
+        .education-item:nth-child(odd) .education-content {
+            text-align: right;
+        }
+        
+        .education-item:nth-child(even) .education-content {
+            text-align: left;
+        }
+
+        .card-bg {
+            background-color: var(--card-bg);
+        }
+
+        .border-custom {
+            border-color: rgba(124, 58, 237, 0.2);
+        }
+
+        /* Light theme specific styles */
+        [data-theme="light"] .bg-gray-900 {
+            background-color: #f9fafb !important;
+        }
+
+        [data-theme="light"] .bg-gray-800 {
+            background-color: #e5e7eb !important;
+        }
+
+        [data-theme="light"] .bg-gray-800\/50 {
+            background-color: rgba(229, 231, 235, 0.5) !important;
+        }
+
+        [data-theme="light"] .bg-gray-800\/80 {
+            background-color: rgba(229, 231, 235, 0.8) !important;
+        }
+
+        [data-theme="light"] .border-gray-800 {
+            border-color: #d1d5db !important;
+        }
+
+        [data-theme="light"] .border-gray-700 {
+            border-color: #d1d5db !important;
+        }
+
+        [data-theme="light"] .border-gray-600 {
+            border-color: #9ca3af !important;
+        }
+
+        [data-theme="light"] .text-gray-400 {
+            color: #6b7280 !important;
+        }
+
+        [data-theme="light"] .text-gray-300 {
+            color: #4b5563 !important;
+        }
+
+        [data-theme="light"] .bg-gray-700 {
+            background-color: #d1d5db !important;
+        }
+
+        [data-theme="light"] .hover\:bg-gray-700:hover {
+            background-color: #9ca3af !important;
+        }
+
+        [data-theme="light"] .text-white {
+            color: #111827 !important;
+        }
+
+        [data-theme="light"] .text-gray-900 {
+            color: #111827 !important;
+        }
+
+        [data-theme="light"] .bg-gray-900 {
+            background-color: #f9fafb !important;
+        }
+
+        /* Chatbot Styles */
+        .chatbot-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .chatbot-toggle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #7c3aed, #a855f7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .chatbot-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        .chatbot-window {
+            position: absolute;
+            bottom: 80px;
+            right: 0;
+            width: 350px;
+            height: 500px;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        .chatbot-header {
+            padding: 15px;
+            background: linear-gradient(135deg, #7c3aed, #a855f7);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chatbot-messages {
+            flex: 1;
+            padding: 15px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .message {
+            max-width: 80%;
+            padding: 10px 15px;
+            border-radius: 18px;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .user-message {
+            align-self: flex-end;
+            background-color: #7c3aed;
+            color: white;
+            border-bottom-right-radius: 5px;
+        }
+
+        .bot-message {
+            align-self: flex-start;
+            background-color: #e5e7eb;
+            color: #374151;
+            border-bottom-left-radius: 5px;
+        }
+
+        .chatbot-input {
+            display: flex;
+            padding: 15px;
+            border-top: 1px solid rgba(124, 58, 237, 0.1);
+        }
+
+        .chatbot-input input {
+            flex: 1;
+            padding: 10px 15px;
+            border-radius: 20px;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            outline: none;
+        }
+
+        .chatbot-input button {
+            margin-left: 10px;
+            padding: 10px 15px;
+            border-radius: 20px;
+            background-color: #7c3aed;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Theme Toggle Button */
+        .theme-toggle {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            color: var(--text-color);
+        }
+
+        .theme-toggle:hover {
+            background-color: rgba(124, 58, 237, 0.1);
+            transform: scale(1.05);
+        }
+
+        .theme-toggle:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.5);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { 
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            to { 
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        
+        .animate-slide-up {
+            animation: slideUp 0.5s ease-out;
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .animate-pulse-slow {
+            animation: pulse 3s infinite;
+        }
+        
+        .animate-bounce-slow {
+            animation: bounce 2s infinite;
+        }
+    </style>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ["Inter", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"],
+                    },
+                    colors: {
+                        primary: {
+                            50: "#faf5ff",
+                            100: "#f3e8ff",
+                            200: "#e9d5ff",
+                            300: "#d8b4fe",
+                            400: "#c084fc",
+                            500: "#a855f7",
+                            600: "#9333ea",
+                            700: "#7c3aed",
+                            800: "#6b21a8",
+                            900: "#581c87",
+                        },
+                    },
+                    animation: {
+                        "fade-in": "fadeIn 0.5s ease-in-out",
+                        "slide-up": "slideUp 0.5s ease-out",
+                        "bounce-slow": "bounce 2s infinite",
+                        "pulse-slow": "pulse 3s infinite",
+                        float: "float 6s ease-in-out infinite",
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            "0%": { opacity: "0" },
+                            "100%": { opacity: "1" },
+                        },
+                        slideUp: {
+                            "0%": { transform: "translateY(20px)", opacity: "0" },
+                            "100%": { transform: "translateY(0)", opacity: "1" },
+                        },
+                        float: {
+                            "0%, 100%": { transform: "translateY(0px)" },
+                            "50%": { transform: "translateY(-10px)" },
+                        },
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-gray-900 text-white font-inter antialiased" data-theme="dark">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-gray-900/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-xl font-bold text-white hover:text-primary-400 transition-colors">
+                        <i class="fas fa-code text-primary-500 mr-2"></i> Avinash Pandey
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <div class="flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="#about" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                        <a href="#portfolio" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Portfolio</a>
+                        <a href="#services" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Services</a>
+                        <a href="#education" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Education</a>
+                        <a href="#contact" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                    
+                    <!-- Theme Toggle Button -->
+                    <button id="theme-toggle" class="theme-toggle ml-4" aria-label="Toggle theme">
+                        <i class="fas fa-moon" id="theme-icon"></i>
+                    </button>
+                </div>
+                
+                <!-- Mobile menu button and theme toggle -->
+                <div class="md:hidden flex items-center space-x-2">
+                    <!-- Theme Toggle Button for Mobile -->
+                    <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon" id="theme-icon-mobile"></i>
+                    </button>
+                    
+                    <!-- Mobile menu button -->
+                    <button id="mobile-menu-button" class="hamburger relative p-3 text-gray-400 hover:text-white focus:outline-none transition-colors duration-300" aria-label="Toggle mobile menu">
+                        <div class="hamburger-lines w-6 h-5 flex flex-col justify-between">
+                            <span class="hamburger-line block w-full h-0.5 bg-current transition-all duration-300 ease-in-out transform origin-center"></span>
+                            <span class="hamburger-line block w-full h-0.5 bg-current transition-all duration-300 ease-in-out transform origin-center"></span>
+                            <span class="hamburger-line block w-full h-0.5 bg-current transition-all duration-300 ease-in-out transform origin-center"></span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-800">
+                <a href="#home" class="mobile-nav-link block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 rounded-md">Home</a>
+                <a href="#about" class="mobile-nav-link block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 rounded-md">About</a>
+                <a href="#portfolio" class="mobile-nav-link block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 rounded-md">Portfolio</a>
+                <a href="#services" class="mobile-nav-link block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 rounded-md">Services</a>
+                <a href="#education" class="mobile-nav-link block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 rounded-md">Education</a>
+                <a href="#contact" class="mobile-nav-link block px-3 py-2 text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700 rounded-md">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Rest of your HTML content remains the same -->
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900">
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-primary-600/20 rounded-full blur-3xl animate-pulse-slow"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl animate-pulse-slow animation-delay-2"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="text-center lg:text-left animate-fade-in">
+                    <div class="mb-6">
+                        <span class="inline-block px-4 py-2 bg-primary-600/20 text-primary-300 rounded-full text-sm font-medium mb-4 animate-slide-up">
+                            <i class="fas fa-rocket mr-2"></i> Available for Projects
+                        </span>
+                        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
+                            Avinash <span class="bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Pandey</span>
+                        </h1>
+                        <p class="text-xl sm:text-2xl text-gray-300 mb-4">Full-Stack Python AI App Developer</p>
+                        <p class="text-lg text-gray-400 max-w-2xl mx-auto lg:mx-0">
+Creating intelligent systems that learn, adapt, and evolve.
+Focused on transforming data into decisions and algorithms into real-world impact.
+Innovation, scalability, and intelligence
+                        </p>
+                    </div>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8">
+                        <a href="#portfolio" class="px-8 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-xl hover:shadow-primary-500/25">
+                            <i class="fas fa-folder-open mr-2"></i>View Portfolio
+                        </a>
+                        <a href="/Avinash.pdf" target="_blank" rel="noopener noreferrer" class="px-8 py-3 bg-gradient-to-r from-purple-600 to-primary-600 text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-xl hover:shadow-purple-500/25 hover:from-primary-600 hover:to-purple-600" aria-label="Download Resume">
+                            <i class="fas fa-file-download mr-2"></i>Get Resume
+                        </a>
+                        <a href="#contact" class="px-8 py-3 border-2 border-primary-600 text-primary-400 hover:bg-primary-600 hover:text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105">
+                            <i class="fas fa-envelope mr-2"></i>Get In Touch
+                        </a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="flex justify-center lg:justify-start space-x-6">
+                        <a href="https://github.com/avinash9354" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="GitHub Profile">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/avinashpandeyai/?trk=opento_sprofile_topcard" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="LinkedIn Profile">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/mr.avi_pandey/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="Instagram Profile">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="Facebook Profile">
+                            <i class="fab fa-facebook text-2xl"></i>
+                        </a>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="Twitter Profile">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="YouTube Channel">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="https://medium.com/@Avinash" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors transform hover:scale-110" aria-label="Medium Blog">
+                            <i class="fab fa-medium text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="relative flex justify-center lg:justify-end animate-float">
+                    <div class="relative">
+                        <div class="w-72 h-72 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-primary-500/30 shadow-2xl shadow-primary-500/20">
+                            <img src="https://i.postimg.cc/VNG8ZQ6N/blue-suit-same-size.png" alt="Avinash Pandey" class="w-full h-full object-cover" />
+                        </div>
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary-600/20 rounded-full blur-xl animate-pulse"></div>
+                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-purple-600/20 rounded-full blur-xl animate-pulse animation-delay-1"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-slow">
+            <a href="#about" class="text-gray-400 hover:text-white transition-colors scroll-indicator" aria-label="Scroll to About section">
+                <i class="fas fa-chevron-down text-2xl" aria-hidden="true"></i>
+                <span class="sr-only">Scroll to About section</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    About <span class="bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Me</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Passionate about creating innovative solutions that make a difference</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- About Content -->
+                <div class="space-y-6">
+                    <p class="text-lg text-gray-300 leading-relaxed">
+I’m a Full-Stack AI Application Developer who’s passionate about creating intelligent, high-performance digital experiences. I specialize in building cross-platform apps that combine smart design, seamless functionality, and the power of AI to make technology more human and intuitive.
+
+My work bridges the gap between innovation and execution — from idea to implementation. Whether it’s a feature-rich mobile app or a scalable web solution, I focus on writing clean, efficient code and integrating intelligent systems that deliver real impact.
+
+Over the years, I’ve contributed to projects across healthcare, education, and e-commerce, each one refining my skills in user-centric design, backend logic, and AI automation. For me, development isn’t just about building apps — it’s about crafting experiences that think, learn, and evolve.
+                    </p>
+                   <!-- <p class="text-lg text-gray-300 leading-relaxed">
+                        My journey in software development has led me to work on diverse projects ranging from healthcare applications to e-commerce platforms, 
+                        always focusing on clean code, scalable architecture, and user-centric design.
+                    </p>-->
+                    
+                    <!-- Skills -->
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="space-y-3">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-building text-primary-500"></i>
+                                <span>AI Modeling</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-bullhorn text-primary-500"></i>
+                                <span>IOS Development</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-paint-brush text-primary-500"></i>
+                                <span>Graphic Design</span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-brain text-primary-500"></i>
+                                <span>AI Integration</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-cloud text-primary-500"></i>
+                                <span>Cloud Solutions</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-mobile-alt text-primary-500"></i>
+                                <span>Mobile Apps</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="text-center p-6 bg-gray-800/80 rounded-xl backdrop-blur-sm border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                        <div class="text-3xl font-bold text-primary-400 mb-2" data-count="2">0</div>
+                        <div class="text-gray-400">Projects</div>
+                    </div>
+                    <div class="text-center p-6 bg-gray-800/80 rounded-xl backdrop-blur-sm border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                        <div class="text-3xl font-bold text-primary-400 mb-2" data-count="1">0</div>
+                        <div class="text-gray-400">Years Experience</div>
+                    </div>
+                    <div class="text-center p-6 bg-gray-800/80 rounded-xl backdrop-blur-sm border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                        <div class="text-3xl font-bold text-primary-400 mb-2" data-count="0">0</div>
+                        <div class="text-gray-400">Admin</div>
+                    </div>
+                    <div class="text-center p-6 bg-gray-800/80 rounded-xl backdrop-blur-sm border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                        <div class="text-3xl font-bold text-primary-400 mb-2" data-count="204">0</div>
+                        <div class="text-gray-400">GitHub Stars</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    My <span class="bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Project</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">A showcase of my recent projects and innovations</p>
+            </div>
+            
+            <!-- Portfolio Filter -->
+            <div class="flex flex-wrap justify-center mb-12 space-x-2 space-y-2">
+                <button class="portfolio-filter active px-6 py-2 rounded-full bg-primary-600 text-white font-medium" data-filter="all">All</button>
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-gray-800 text-gray-300 hover:bg-gray-700 font-medium transition-colors" data-filter="mobile">Mobile</button>
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-gray-800 text-gray-300 hover:bg-gray-700 font-medium transition-colors" data-filter="web">Web</button>
+                <button class="portfolio-filter px-6 py-2 rounded-full bg-gray-800 text-gray-300 hover:bg-gray-700 font-medium transition-colors" data-filter="ai">AI</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Smart Parking & Charging System -->
+                <div class="portfolio-item group relative bg-gray-800 rounded-xl overflow-hidden hover:transform hover:scale-105 transition-all duration-300" data-category="web">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Smart Parking & Charging System" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="flex space-x-3">
+                                <a href="https://github.com/avinash9354" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-10 h-10 bg-white/20 backdrop-blur-sm rounded-full text-white hover:bg-white/30 transition-colors" aria-label="View Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-10 h-10 bg-white/20 backdrop-blur-sm rounded-full text-white hover:bg-white/30 transition-colors" aria-label="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="px-2 py-1 bg-primary-600/20 text-primary-300 rounded text-xs font-medium">Web</span>
+                            <span class="px-2 py-1 bg-green-600/20 text-green-300 rounded text-xs font-medium">IoT</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Smart Parking & Charging System</h3>
+                        <p class="text-gray-400 mb-4">An intelligent parking management system with EV charging integration, real-time availability tracking, and automated payment processing for urban environments.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">Node.js</span>
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">TypeScript</span>
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">Supabase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item group relative bg-gray-800 rounded-xl overflow-hidden hover:transform hover:scale-105 transition-all duration-300" data-category="mobile">
+                    <div class="relative overflow-hidden">
+                        <img src="https://i.postimg.cc/zGMrsxcK/df.png" alt="Avinash Pandey" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="flex space-x-3">
+                                <a href="https://play.google.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-10 h-10 bg-white/20 backdrop-blur-sm rounded-full text-white hover:bg-white/30 transition-colors" aria-label="Download from Google Play">
+                                    <i class="fab fa-google-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="px-2 py-1 bg-primary-600/20 text-primary-300 rounded text-xs font-medium">Mobile</span>
+                            <span class="px-2 py-1 bg-purple-600/20 text-purple-300 rounded text-xs font-medium">Education</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Ai Search</h3>
+                        <p class="text-gray-400 mb-4">Comprehensive Indian app with accurate prayer times, full English with translations in 20+ languages, Hadees, audio recitations, and Indian scholars content.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">Python</span>
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">Indian</span>
+                            <span class="px-3 py-1 bg-gray-700 text-gray-300 rounded-full text-sm">Bhagwat Gita</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add more portfolio items as needed -->
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://play.google.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 border-2 border-primary-600 text-primary-400 hover:bg-primary-600 hover:text-white rounded-lg font-medium transition-all duration-300 mr-4" aria-label="View More Apps on Google Play Store">
+                    <i class="fab fa-google-play mr-2"></i> View More on Play Store
+                </a>
+                <a href="https://github.com/avinash9354" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 border-2 border-gray-600 text-gray-400 hover:bg-gray-600 hover:text-white rounded-lg font-medium transition-all duration-300" aria-label="View Source Code on GitHub">
+                    <i class="fab fa-github mr-2"></i> View Code on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    My <span class="bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Skill</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Comprehensive solutions for your digital needs</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Mobile Development -->
+                <div class="service-card group bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-600/30 transition-colors">
+                            <i class="fas fa-mobile-alt text-2xl text-primary-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Mobile Development</h3>
+                        <p class="text-gray-400 mb-6">Cross-platform mobile applications using SwiftUI for iOS and Android with native performance.</p>
+                        <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Cross-platform development</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Native performance</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Custom UI/UX design</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>App store deployment</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Web Development -->
+                <div class="service-card group bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-600/30 transition-colors">
+                            <i class="fas fa-laptop-code text-2xl text-primary-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Web Development</h3>
+                        <p class="text-gray-400 mb-6">Modern web applications using React, Next.js, and chrome-edge technologies for optimal performance.</p>
+                        <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Responsive design</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Performance optimization</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Modern frameworks</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- AI Integration -->
+                <div class="service-card group bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-600/30 transition-colors">
+                            <i class="fas fa-brain text-2xl text-primary-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">AI Integration</h3>
+                        <p class="text-gray-400 mb-6">Integrate artificial intelligence and machine learning capabilities into your applications.</p>
+                        <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Custom AI solutions</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Machine learning models</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Data Science</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>API integration</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Cloud Solutions -->
+                <div class="service-card group bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-600/30 transition-colors">
+                            <i class="fas fa-cloud text-2xl text-primary-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Cloud Solutions</h3>
+                        <p class="text-gray-400 mb-6">Scalable cloud infrastructure and deployment solutions for your applications.</p>
+                        <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>AWS deployment</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Docker containerization</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Consulting -->
+                <div class="service-card group bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-600/30 transition-colors">
+                            <i class="fas fa-lightbulb text-2xl text-primary-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Technical Consulting</h3>
+                        <p class="text-gray-400 mb-6">Expert advice on technology choices, architecture decisions, and project planning.</p>
+                        <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Technology assessment</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Architecture planning</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Code reviews</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Team training</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Maintenance -->
+                <div class="service-card group bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-600/30 transition-colors">
+                            <i class="fas fa-tools text-2xl text-primary-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Maintenance & Support</h3>
+                        <p class="text-gray-400 mb-6">Ongoing maintenance, updates, and support for your applications and systems.</p>
+                        <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Bug fixes & updates</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Performance monitoring</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Security update</li>
+                            <li><i class="fas fa-check text-primary-500 mr-2"></i>Technical support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Education & <span class="bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Certifications</span></h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">My academic journey and professional certifications</p>
+            </div>
+            
+            <!-- Education Timeline -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold mb-8 text-center text-white">Academic Journey</h3>
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary-600/30"></div>
+                    
+                    <!-- Education Items -->
+                    <div class="space-y-12">
+                        <!-- Post Graduation -->
+                        <div class="education-item relative flex flex-col md:flex-row items-center">
+                            <div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+                                <div class="inline-block bg-gray-800/80 backdrop-blur-sm rounded-xl p-6 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105 w-full">
+                                    <div class="flex items-center justify-end mb-4">
+                                        <span class="px-3 py-1 bg-primary-600/20 text-primary-300 rounded-full text-sm font-medium">2023 - 2025</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-white mb-2">Master of Computer Applications (MCA)</h4>
+                                    <p class="text-gray-400 mb-4">Lovely Professional University</p>
+                                    <p class="text-gray-300">Specialized in Artificial Intelligence and Machine Learning with focus on practical implementation of algorithms and data structures.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary-600 rounded-full border-4 border-gray-900 z-10"></div>
+                            <div class="md:w-1/2 md:pl-12"></div>
+                        </div>
+                        
+                        <!-- Under Graduation -->
+                        <div class="education-item relative flex flex-col md:flex-row items-center">
+                            <div class="md:w-1/2 md:pr-12"></div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary-600 rounded-full border-4 border-gray-900 z-10"></div>
+                            <div class="md:w-1/2 md:pl-12 mb-6 md:mb-0">
+                                <div class="inline-block bg-gray-800/80 backdrop-blur-sm rounded-xl p-6 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105 w-full">
+                                    <div class="flex items-center mb-4">
+                                        <span class="px-3 py-1 bg-primary-600/20 text-primary-300 rounded-full text-sm font-medium">2020 - 2023</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-white mb-2">Bachelor of Computer Applications (BCA)</h4>
+                                    <p class="text-gray-400 mb-4">Chhatrapati Shahu Ji Maharaj University Kanpur</p>
+                                    <p class="text-gray-300">Focused on foundational computer science concepts, programming languages, and software development methodologies.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 12th Class -->
+                        <div class="education-item relative flex flex-col md:flex-row items-center">
+                            <div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+                                <div class="inline-block bg-gray-800/80 backdrop-blur-sm rounded-xl p-6 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105 w-full">
+                                    <div class="flex items-center justify-end mb-4">
+                                        <span class="px-3 py-1 bg-primary-600/20 text-primary-300 rounded-full text-sm font-medium">2019 - 2020</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-white mb-2">Class XII (Senior Secondary)</h4>
+                                    <p class="text-gray-400 mb-4">Satguru Kabeer Birangana Jhalkaribai Inter College</p>
+                                    <p class="text-gray-300">Completed with focus on Science stream with Computer Science as an elective subject.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary-600 rounded-full border-4 border-gray-900 z-10"></div>
+                            <div class="md:w-1/2 md:pl-12"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certifications -->
+            <div>
+                <h3 class="text-2xl font-bold mb-8 text-center text-white">Professional Certifications</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Certificate 1 -->
+                    <div class="certificate-item group bg-gray-800/80 backdrop-blur-sm rounded-xl p-6 border border-gray-700 hover:border-primary-500/50 transition-all duration-300 transform hover:scale-105">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-16 h-16 bg-primary-600/20 rounded-lg flex items-center justify-center group-hover:bg-primary-600/30 transition-colors">
+                                <i class="fas fa-certificate text-2xl text-primary-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">AI Agents & The Future of Jobs</h4>
+                                <p class="text-gray-400 mb-4">Issued by: Capabl from Techno Group</p>
+                                <p class="text-gray-300 mb-4">Certificate of participation in Founder's Talk on AI Agents & The Future of Jobs delivered by Mr. Mayank Arora, CEO of Capabl.</p>
+                                <div class="flex items-center text-sm text-gray-400">
+                                    <i class="fas fa-calendar-alt mr-2"></i>
+                                    <span>Issued: September 2025</span>
+                                </div>
+                                <div class="mt-4">
+                                    <a href="PG.pdf" target="_blank" class="inline-flex items-center px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg transition-colors">
+                                        <i class="fas fa-file-pdf mr-2"></i> View Certificate
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Let's Work <span class="bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Together</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Have a project in mind? Let's discuss how I can help bring your ideas to life</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-800/80 backdrop-blur-sm rounded-xl p-8 border border-gray-700">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
+                                <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors" placeholder="Your Name" />
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors" placeholder="your@email.com" />
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors" placeholder="Project Discussion" />
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="6" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors resize-none" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-8 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-gray-800">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-primary-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">Location</h3>
+                            <p class="text-gray-400">India 🇮🇳<br />Available for Remote Work Globally</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-envelope text-primary-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">Email</h3>
+                            <a href="mailto:abhinashpanday911842@gmail.com" class="text-gray-400 hover:text-primary-400 transition-colors">abhinashpanday911842@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-phone text-primary-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">Phone</h3>
+                            <a href="tel:+91XXXXXX1640" class="text-gray-400 hover:text-primary-400 transition-colors">+91 XXXXXX1640</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-600/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-clock text-primary-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">Response Time</h3>
+                            <p class="text-gray-400">Usually within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="pt-6">
+                        <h3 class="text-lg font-semibold text-white mb-4">Connect With Me</h3>
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/avinash9354" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit GitHub Profile">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/avinashpandeyai/?trk=opento_sprofile_topcard" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit LinkedIn Profile">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit Twitter Profile">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit YouTube Channel">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="https://www.instagram.com/mr.avi_pandey/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit Instagram Profile">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit Facebook Profile">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://medium.com/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-700 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-300 transform hover:scale-110" aria-label="Visit Medium Profile">
+                                <i class="fab fa-medium"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="lg:col-span-2">
+                    <div class="mb-6">
+                        <h3 class="text-xl font-bold text-white mb-4">
+                            <i class="fas fa-code text-primary-500 mr-2"></i> Avinash Pandey
+                        </h3>
+                        <p class="text-gray-400 max-w-md">
+                            Full-Stack Python App Developer passionate about creating innovative solutions that empower businesses and communities worldwide.
+                        </p>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/avinash9354" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit GitHub Profile">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/avinashpandeyai/?trk=opento_sprofile_topcard" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit LinkedIn Profile">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/mr.avi_pandey/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit Instagram Profile">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit Facebook Profile">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit Twitter Profile">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit YouTube Channel">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="https://medium.com/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit Medium Profile">
+                            <i class="fab fa-medium text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#education" class="text-gray-400 hover:text-white transition-colors">Education</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Featured Projects -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Featured Projects</h4>
+                    <ul class="space-y-2">
+                        <li><a href="https://openlisting0.org" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit OpenListings Project">OpenListings</a></li>
+                        <li><a href="https://connect.avinash.dev" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit Connect Platform Project">Connect Platform</a></li>
+                        <li><a href="https://Avinash.web.app" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit Avinash Pandey Project">Avinash Pandey</a></li>
+                        <li><a href="https://github.com/avinash9354" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Visit GitHub Portfolio">GitHub Portfolio</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2025 Avinash Pandey. All rights reserved.</p>
+                <p class="text-gray-400 text-sm mt-4 md:mt-0">Made with <i class="fas fa-heart text-purple-500"></i> in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbot-toggle">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <div>
+                    <h3 class="font-bold">Avinash AI Assistant</h3>
+                    <p class="text-sm opacity-80">Ask me about services, projects, or anything else!</p>
+                </div>
+                <button id="chatbot-close" class="text-white">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="message bot-message">
+                    Hello! I'm Avinash's AI assistant. How can I help you today? You can ask me about services, projects, education, experience, or anything else related to Avinash's portfolio.
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbot-input" placeholder="Type your message..." />
+                <button id="chatbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+   <!-- Custom JavaScript -->
+<script>
+    // Theme Toggle Functionality
+    function initTheme() {
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeToggleMobile = document.getElementById('theme-toggle-mobile');
+        const themeIcon = document.getElementById('theme-icon');
+        const themeIconMobile = document.getElementById('theme-icon-mobile');
+        const body = document.body;
+        
+        // Check for saved theme preference or default to dark
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        body.setAttribute('data-theme', savedTheme);
+        updateThemeIcon(savedTheme);
+        
+        // Theme toggle event listeners
+        themeToggle.addEventListener('click', toggleTheme);
+        themeToggleMobile.addEventListener('click', toggleTheme);
+        
+        function toggleTheme() {
+            const currentTheme = body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
+        }
+        
+        function updateThemeIcon(theme) {
+            if (theme === 'dark') {
+                themeIcon.className = 'fas fa-moon';
+                themeIconMobile.className = 'fas fa-moon';
+            } else {
+                themeIcon.className = 'fas fa-sun';
+                themeIconMobile.className = 'fas fa-sun';
+            }
+        }
+    }
+
+    // Mobile Menu Toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburger = document.querySelector('.hamburger');
+        
+        mobileMenu.classList.toggle('hidden');
+        hamburger.classList.toggle('active');
+    });
+
+    // Smooth Scrolling for Navigation Links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                const hamburger = document.querySelector('.hamburger');
+                mobileMenu.classList.add('hidden');
+                hamburger.classList.remove('active');
+                
+                // Scroll to target
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Navbar Background on Scroll
+    window.addEventListener('scroll', function() {
+        const navbar = document.getElementById('navbar');
+        if (window.scrollY > 100) {
+            navbar.classList.add('bg-gray-900');
+            navbar.classList.remove('bg-gray-900/80');
+        } else {
+            navbar.classList.remove('bg-gray-900');
+            navbar.classList.add('bg-gray-900/80');
+        }
+    });
+
+    // Active Navigation Link
+    window.addEventListener('scroll', function() {
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
+        
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (scrollY >= (sectionTop - 100)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    // Portfolio Filter
+    const portfolioFilters = document.querySelectorAll('.portfolio-filter');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+    
+    portfolioFilters.forEach(filter => {
+        filter.addEventListener('click', function() {
+            // Update active filter
+            portfolioFilters.forEach(f => f.classList.remove('active'));
+            this.classList.add('active');
+            
+            const filterValue = this.getAttribute('data-filter');
+            
+            // Filter items
+            portfolioItems.forEach(item => {
+                if (filterValue === 'all' || item.getAttribute('data-category').includes(filterValue)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+
+    // Counter Animation for Stats
+    function animateCounter() {
+        const counters = document.querySelectorAll('[data-count]');
+        
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-count');
+            const count = +counter.innerText;
+            const increment = target / 100;
+            
+            if (count < target) {
+                counter.innerText = Math.ceil(count + increment);
+                setTimeout(() => animateCounter(), 20);
+            } else {
+                counter.innerText = target;
+            }
+        });
+    }
+
+    // Initialize counter when stats section is in view
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounter();
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+
+    const aboutSection = document.getElementById('about');
+    if (aboutSection) {
+        observer.observe(aboutSection);
+    }
+
+    // Contact Form Submission
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Get form data
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData);
+        
+        // Here you would typically send the data to a server
+        console.log('Form submitted:', data);
+        
+        // Show success message (in a real application, you'd handle this properly)
+        alert('Thank you for your message! I will get back to you soon.');
+        this.reset();
+    });
+
+    // Enhanced Chatbot with Internet Search (Option 1)
+    const chatbotToggle = document.getElementById('chatbot-toggle');
+    const chatbotWindow = document.getElementById('chatbot-window');
+    const chatbotClose = document.getElementById('chatbot-close');
+    const chatbotMessages = document.getElementById('chatbot-messages');
+    const chatbotInput = document.getElementById('chatbot-input');
+    const chatbotSend = document.getElementById('chatbot-send');
+
+    // DeepSeek API Configuration
+    const DEEPSEEK_API_KEY = 'sk-578a25cfa5f64d9a9ef2d4b3469ef671';
+    const DEEPSEEK_API_URL = 'https://api.deepseek.com/chat/completions';
+
+    chatbotToggle.addEventListener('click', function() {
+        chatbotWindow.style.display = 'flex';
+        chatbotInput.focus();
+    });
+
+    chatbotClose.addEventListener('click', function() {
+        chatbotWindow.style.display = 'none';
+    });
+
+    chatbotSend.addEventListener('click', sendMessage);
+    chatbotInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            sendMessage();
+        }
+    });
+
+    // System prompt for internet-connected chatbot
+    const internetContext = `
+You are Avinash AI Assistant, a helpful and knowledgeable chatbot for Avinash Pandey's portfolio website. 
+You have access to real-time internet search to provide accurate, up-to-date information.
+
+PRIMARY ROLE: Represent Avinash Pandey and his portfolio
+- Full-Stack Python App Developer with 4 years of experience
+- Specializes in Python, AI integration, and modern web technologies
+- Services: Mobile Development, Web Development, AI Integration, Cloud Solutions, Technical Consulting, Maintenance & Support
+- Education: MCA (AI/ML specialization), BCA, Class XII Science
+- Contact: abhinashpanday911842@gmail.com
+- GitHub: https://github.com/avinash9354
+- LinkedIn: https://www.linkedin.com/in/avinashpandeyai/
+- Location: India (Available for remote work globally)
+
+INTERNET ACCESS: You can search the web for:
+- Current events and news
+- Real-time information (weather, stock prices, etc.)
+- Latest technology trends and updates
+- Recent developments in AI and programming
+- General knowledge and factual information
+- How-to guides and tutorials
+- Any other information users might need
+
+INSTRUCTIONS:
+1. For portfolio-related questions, provide detailed information about Avinash's work, services, and experience
+2. For other questions, use internet search to provide accurate, current information
+3. Always maintain a professional, helpful, and friendly tone
+4. Be honest about limitations if you can't find specific information
+5. When discussing current events or real-time data, mention that you're using web search
+6. For business inquiries or specific project discussions, suggest contacting Avinash directly
+
+IMPORTANT: You have web search capabilities enabled. Use them to provide the most accurate and up-to-date answers to any question.
+
+Current date: ${new Date().toISOString().split('T')[0]}
+`;
+
+    async function sendMessage() {
+        const message = chatbotInput.value.trim();
+        if (message === '') return;
+
+        // Add user message
+        addMessage(message, 'user');
+        chatbotInput.value = '';
+        chatbotInput.disabled = true;
+        chatbotSend.disabled = true;
+
+        // Show typing indicator
+        const typingIndicator = document.createElement('div');
+        typingIndicator.id = 'typing-indicator';
+        typingIndicator.classList.add('message', 'bot-message');
+        typingIndicator.innerHTML = '<i>Searching for current information...</i>';
+        chatbotMessages.appendChild(typingIndicator);
+        chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+
+        try {
+            const response = await generateInternetResponse(message);
+            document.getElementById('typing-indicator').remove();
+            addMessage(response, 'bot');
+        } catch (error) {
+            document.getElementById('typing-indicator').remove();
+            console.error('Error with AI service:', error);
+            
+            // Enhanced fallback for API failures
+            const fallbackResponse = generateEnhancedFallback(message);
+            addMessage("I'm having trouble connecting to my search capabilities. " + fallbackResponse, 'bot');
+        } finally {
+            chatbotInput.disabled = false;
+            chatbotSend.disabled = false;
+            chatbotInput.focus();
+        }
+    }
+
+    // Internet-enabled response generation
+    async function generateInternetResponse(message) {
+        const response = await fetch(DEEPSEEK_API_URL, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${DEEPSEEK_API_KEY}`
+            },
+            body: JSON.stringify({
+                model: "deepseek-chat",
+                messages: [
+                    {
+                        role: "system",
+                        content: internetContext
+                    },
+                    {
+                        role: "user",
+                        content: message
+                    }
+                ],
+                max_tokens: 2000,
+                temperature: 0.7,
+                stream: false,
+                web_search: true  // This enables internet search!
+            })
+        });
+
+        if (!response.ok) {
+            const errorText = await response.text();
+            throw new Error(`API request failed with status ${response.status}: ${errorText}`);
+        }
+
+        const data = await response.json();
+        return data.choices[0].message.content;
+    }
+
+    // Enhanced fallback responses
+    function generateEnhancedFallback(message) {
+        const lowerMessage = message.toLowerCase();
+        
+        // Portfolio-specific responses
+        if (lowerMessage.includes('avinash') || lowerMessage.includes('portfolio') || 
+            lowerMessage.includes('service') || lowerMessage.includes('project')) {
+            return "Avinash is a Full-Stack Python Developer with 4 years of experience. He specializes in AI integration, mobile development, web development, and cloud solutions. You can view his projects on GitHub or contact him at abhinashpanday911842@gmail.com for collaborations.";
+        }
+        
+        if (lowerMessage.includes('experience') || lowerMessage.includes('year')) {
+            return "Avinash has 4 years of software development experience working on diverse projects including healthcare applications, e-commerce platforms, and IoT solutions like the Smart Parking & Charging System.";
+        }
+        
+        if (lowerMessage.includes('skill') || lowerMessage.includes('technology')) {
+            return "Avinash's technical skills include Python, JavaScript, TypeScript, React, Next.js, Node.js, SwiftUI, AI/ML integration, AWS, Docker, and various modern development frameworks.";
+        }
+        
+        if (lowerMessage.includes('contact') || lowerMessage.includes('email') || lowerMessage.includes('hire')) {
+            return "You can contact Avinash at abhinashpanday911842@gmail.com or connect on LinkedIn. He's available for remote work globally and typically responds within 24 hours.";
+        }
+        
+        // General questions fallback
+        if (lowerMessage.includes('hello') || lowerMessage.includes('hi')) {
+            return "Hello! I'm Avinash's AI assistant. While my internet search is temporarily unavailable, I can still help with information about Avinash's portfolio and general questions. How can I assist you?";
+        }
+        
+        if (lowerMessage.includes('weather') || lowerMessage.includes('news') || lowerMessage.includes('current')) {
+            return "I'm currently unable to access real-time information. For current weather, news, or other real-time data, please check dedicated weather or news websites.";
+        }
+        
+        return "I'm currently unable to search for real-time information. However, I can tell you about Avinash's portfolio and services. For specific questions requiring current data, please check relevant websites or contact Avinash directly at abhinashpanday911842@gmail.com";
+    }
+
+    function addMessage(text, sender) {
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message');
+        messageDiv.classList.add(sender === 'user' ? 'user-message' : 'bot-message');
+        messageDiv.textContent = text;
+        chatbotMessages.appendChild(messageDiv);
+        chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+    }
+
+    // Initialize chatbot with welcome message
+    function initChatbot() {
+        chatbotMessages.innerHTML = '';
+        addMessage("Hello! I'm Avinash's AI assistant with internet access. I can help you with information about Avinash's portfolio, services, and experience. I can also search the web for current information, news, technology updates, or answer any other questions you might have. What would you like to know today?", 'bot');
+    }
+
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', function() {
+        // Initialize theme functionality
+        initTheme();
+        
+        // Initialize chatbot
+        initChatbot();
+        
+        // Set initial active nav link
+        const homeLink = document.querySelector('a[href="#home"]');
+        if (homeLink) homeLink.classList.add('active');
+    });
+</script>
+</body>
+</html>
